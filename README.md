@@ -1,3 +1,3 @@
 # delta-demo
-This is demo repository for git and githubb.
+This is demo repository for git and github class.
 
